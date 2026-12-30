@@ -12,4 +12,6 @@
 - Dropping look-alike transactions: rejected, they are flagged.
 - Blocking overdrafts: rejected, it would refuse true custodian records.
 
-**My review and corrections:** none yet.
+**After the 1-hour limit:** GitHub Copilot reviewed the project. I kept its
+  tzdata dependency (needed on Windows). With Claude's help, I rejected its
+  pagination change and test: the test also passed on the old code.
